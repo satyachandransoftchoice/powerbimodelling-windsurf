@@ -22,6 +22,34 @@ That's it. The MCP server binary downloads automatically on first launch via `np
 
 ---
 
+## Cascade Agent Prompt (Automated Setup)
+
+Instead of following the manual steps, you can paste this prompt directly into Windsurf's Cascade chat and it will set everything up for you:
+
+> **Copy and paste the entire block below into Cascade:**
+
+````
+Clone the repo at <your-repo-url> and configure Windsurf to use the Power BI Modeling MCP server. Here's what to do:
+
+1. Clone the repo: git clone <your-repo-url>
+2. Read the mcp_config.json file from the cloned repo.
+3. Check if the Windsurf MCP config file already exists at:
+   - Windows: %USERPROFILE%\.codeium\windsurf\mcp_config.json
+   - macOS/Linux: ~/.codeium/windsurf/mcp_config.json
+4. If it exists, merge the "powerbi-modeling-mcp" entry from the repo's mcp_config.json into the existing file's "mcpServers" object — do NOT overwrite other servers.
+5. If it does not exist, copy the repo's mcp_config.json to that path.
+6. Confirm the config is correct by reading back the file.
+7. Tell me to restart Windsurf to activate the MCP server.
+````
+
+After Cascade completes the setup and you restart Windsurf, verify by asking:
+
+```
+What Power BI modeling tools are available?
+```
+
+---
+
 ## Prerequisites
 
 ### Required
