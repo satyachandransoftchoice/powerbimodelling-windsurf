@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+*.log
+package-lock.json
+src/
+tsconfig.json
+package.json
+.env.example
