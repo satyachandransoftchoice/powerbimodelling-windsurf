@@ -29,9 +29,9 @@ Instead of following the manual steps, you can paste this prompt directly into W
 > **Copy and paste the entire block below into Cascade:**
 
 ````
-Clone the repo at <your-repo-url> and configure Windsurf to use the Power BI Modeling MCP server. Here's what to do:
+Clone the repo at https://github.com/satyachandransoftchoice/powerbimodelling-windsurf.git and configure Windsurf to use the Power BI Modeling MCP server. Here's what to do:
 
-1. Clone the repo: git clone <your-repo-url>
+1. Clone the repo: git clone https://github.com/satyachandransoftchoice/powerbimodelling-windsurf.git
 2. Read the mcp_config.json file from the cloned repo.
 3. Check if the Windsurf MCP config file already exists at:
    - Windows: %USERPROFILE%\.codeium\windsurf\mcp_config.json
@@ -83,7 +83,7 @@ Confirm output is `v18.x.x` or higher.
 ### Step 2: Clone This Repo
 
 ```sh
-git clone <your-repo-url>
+git clone https://github.com/satyachandransoftchoice/powerbimodelling-windsurf.git
 ```
 
 ### Step 3: Copy MCP Config
